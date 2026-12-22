@@ -1,6 +1,6 @@
-# Holdout
+# Holdout: a research and coding agent
 
-[![CI](https://github.com/arvindersingh39/holdout-research/actions/workflows/ci.yml/badge.svg)](https://github.com/arvindersingh39/holdout-research/actions/workflows/ci.yml)
+[![CI](https://github.com/arvindersingh39/Research_and_coding-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/arvindersingh39/Research_and_coding-agent/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
@@ -21,8 +21,8 @@ You need [uv](https://docs.astral.sh/uv/) (it installs Python 3.12 for you) and,
 [Docker](https://www.docker.com/).
 
 ```bash
-git clone https://github.com/arvindersingh39/holdout-research.git
-cd holdout-research
+git clone https://github.com/arvindersingh39/Research_and_coding-agent.git
+cd Research_and_coding-agent
 ./scripts/setup.sh
 ```
 
@@ -147,7 +147,7 @@ the [redesign](docs/design-history.md) to the current network.
 ## Roadmap
 
 - [ ] Harden crash recovery so a killed step re-runs cleanly
-- [ ] Add a full-screen terminal app and an `holdout doctor` command
+- [ ] Add a full-screen terminal app and a `holdout doctor` command
 - [ ] Run the WhatsApp gates live
 
 ## Development
